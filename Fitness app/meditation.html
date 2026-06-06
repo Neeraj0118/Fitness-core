@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Meditation Timer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+  </head>
+  <body style="background: linear-gradient(135deg, #0a3852, #0c5a70, #0c6d62);">
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Meditation Timer</h1>
+      <p>Choose a duration, breathe deeply, and reset with calm focus.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-grid">
+        <div class="input-group">
+          <label for="meditation-duration">Meditation Duration (minutes)</label>
+          <select id="meditation-duration">
+            <option value="5">5 minutes</option>
+            <option value="10">10 minutes</option>
+            <option value="15">15 minutes</option>
+            <option value="20">20 minutes</option>
+          </select>
+        </div>
+        <div class="timer-wrap">
+          <div class="timer-circle">
+            <svg width="220" height="220">
+              <circle
+                cx="110"
+                cy="110"
+                r="96"
+                stroke="rgba(255,255,255,0.2)"
+                stroke-width="14"
+                fill="none"
+              />
+              <circle
+                id="progress-ring"
+                cx="110"
+                cy="110"
+                r="96"
+                stroke="url(#grad)"
+                stroke-width="14"
+                fill="none"
+                stroke-linecap="round"
+                stroke-dasharray="603"
+                stroke-dashoffset="603"
+              />
+              <defs>
+                <linearGradient id="grad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#10b9b0" />
+                  <stop offset="100%" stop-color="#3bd18f" />
+                </linearGradient>
+              </defs>
+            </svg>
+            <div class="timer-time" id="meditation-time">05:00</div>
+          </div>
+          <div class="action-row">
+            <button class="btn primary" id="start-meditation">Start</button>
+            <button class="btn ghost" id="pause-meditation">Pause</button>
+            <button class="btn ghost" id="reset-meditation">Reset</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/meditation.js"></script>
+  </body>
+</html>

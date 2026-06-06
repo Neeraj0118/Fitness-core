@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Authentication</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/auth.css" />
+  </head>
+  <body>
+    <div class="auth-container">
+      <div class="auth-card">
+        
+        <!-- LOGIN SECTION -->
+        <div id="login-section" class="auth-section active">
+          <h2>Welcome Back</h2>
+          <p>Log in to access your fitness trackers.</p>
+          
+          <form class="auth-form" id="login-form">
+            <div>
+              <label for="login-email">Email</label>
+              <input type="email" id="login-email" required placeholder="you@example.com" />
+            </div>
+            <div>
+              <label for="login-password">Password</label>
+              <input type="password" id="login-password" required placeholder="••••••••" />
+            </div>
+            <button type="submit" class="auth-btn">Log In</button>
+          </form>
+          
+          <div class="auth-toggle">
+            Don't have an account? <a href="#" id="show-signup">Sign Up</a>
+          </div>
+        </div>
+
+        <!-- SIGNUP SECTION -->
+        <div id="signup-section" class="auth-section">
+          <h2>Create Account</h2>
+          <p>Join FITCORE to start tracking your progress.</p>
+          
+          <form class="auth-form" id="signup-form">
+            <div>
+              <label for="signup-name">Full Name</label>
+              <input type="text" id="signup-name" required placeholder="John Doe" />
+            </div>
+            <div>
+              <label for="signup-email">Email</label>
+              <input type="email" id="signup-email" required placeholder="you@example.com" />
+            </div>
+            <div>
+              <label for="signup-password">Password</label>
+              <input type="password" id="signup-password" required placeholder="••••••••" minlength="6" />
+            </div>
+            <button type="submit" class="auth-btn">Sign Up</button>
+          </form>
+          
+          <div class="auth-toggle">
+            Already have an account? <a href="#" id="show-login">Log In</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- main.js handles global logic, auth.js handles page-specific auth logic -->
+    <script src="js/main.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>

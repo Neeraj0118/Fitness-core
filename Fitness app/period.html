@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Period Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Period Tracker</h1>
+      <p>Plan ahead with cycle predictions and ovulation insights.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-grid">
+        <div class="input-group">
+          <label for="period-start">Start Date of Period</label>
+          <input id="period-start" type="date" />
+        </div>
+        <div class="input-group">
+          <label for="cycle-length">Average Cycle Length (days)</label>
+          <input id="cycle-length" type="number" min="21" max="40" />
+        </div>
+        <div class="input-group">
+          <button class="btn primary" id="generate-period">
+            Generate Calendar
+          </button>
+          <button class="btn ghost" id="reset-period">Reset</button>
+        </div>
+      </div>
+
+      <div class="panel-grid" style="margin-top: 24px;">
+        <div class="stats">
+          <div class="stat-card">
+            <p>Next Period Date</p>
+            <strong id="next-period">--</strong>
+          </div>
+          <div class="stat-card">
+            <p>Ovulation Window</p>
+            <strong id="ovulation-window">--</strong>
+          </div>
+        </div>
+        <div class="calendar">
+          <div class="calendar-header">
+            <h3 id="calendar-title">Calendar</h3>
+            <p class="note">Period = Red | Ovulation = Green</p>
+          </div>
+          <div class="calendar-grid" id="calendar-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/period.js"></script>
+  </body>
+</html>

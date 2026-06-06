@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Workout Split Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+    <link rel="stylesheet" href="css/workout.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Workout Split Tracker</h1>
+      <p>Generate a personalized workout plan based on your fitness goal.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-grid">
+        <div class="input-group">
+          <label for="goal-select">What is your fitness goal?</label>
+          <select id="goal-select">
+            <option value="lose-weight">Lose Weight</option>
+            <option value="core-strength">Core Strength</option>
+            <option value="gain-weight">Gain Weight</option>
+            <option value="cardio-health">Improve Cardiovascular Health</option>
+            <option value="build-strength">Build Strength</option>
+            <option value="flexibility">Flexibility</option>
+            <option value="muscle-toning">Muscle Toning</option>
+            <option value="endurance">Endurance</option>
+            <option value="full-body">Full Body Fitness</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label>Plan Controls</label>
+          <div class="plan-actions">
+            <button class="btn primary" id="generate-plan">
+              Generate Plan
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin: 24px 0 12px;">
+        <h3 id="plan-title">Your 7-Day Workout Split</h3>
+        <p class="note" id="plan-note">
+          Pick a goal and generate your personalized schedule.
+        </p>
+      </div>
+
+      <div class="plan-grid" id="plan-grid"></div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/workout.js"></script>
+  </body>
+</html>

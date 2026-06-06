@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Water Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Water Tracker</h1>
+      <p>
+        Stay hydrated with daily goals, intake logs, and a clean progress view.
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="input-group" style="margin-bottom: 24px; max-width: 200px;">
+        <label for="water-date">Select Date</label>
+        <input type="date" id="water-date" class="form-input" />
+      </div>
+      <div class="panel-grid">
+        <div class="input-group">
+          <label for="water-goal">Daily Water Goal (ml)</label>
+          <input
+            id="water-goal"
+            type="number"
+            min="1"
+            placeholder="e.g. 2500"
+          />
+          <button class="btn primary" id="save-goal">Save Goal</button>
+        </div>
+        <div class="input-group">
+          <label for="water-intake">Add Water Intake (ml)</label>
+          <input
+            id="water-intake"
+            type="number"
+            min="1"
+            placeholder="e.g. 300"
+          />
+          <button class="btn primary" id="add-intake">Add Intake</button>
+        </div>
+        <div class="stats">
+          <div class="stat-card">
+            <p>Total Consumed</p>
+            <strong id="total-consumed">0 ml</strong>
+          </div>
+          <div class="stat-card">
+            <p>Remaining</p>
+            <strong id="remaining">0 ml</strong>
+          </div>
+          <div class="stat-card">
+            <p>Goal Completion</p>
+            <strong id="completion-time">Not reached</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="progress-bar" style="margin: 24px 0 12px;">
+        <div class="progress" id="water-progress"></div>
+      </div>
+      <p class="note" id="progress-note">Set a goal to start tracking.</p>
+
+      <div class="action-row" style="margin-top: 20px;">
+        <button class="btn ghost" id="reset-water">Reset</button>
+        <a class="btn ghost" href="index.html">Back Home</a>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/water.js"></script>
+  </body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Track Your Fitness</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/home.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="#features">Features</a>
+          <a href="#about">About Us</a>
+          <a href="#contact">Contact Us</a>
+          <a href="#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-content">
+          <p class="tag" id="welcome-tag">Modern Fitness Toolkit</p>
+          <h1>Track Your Fitness. Transform Your Life.</h1>
+          <p class="subtitle">
+            FITCORE combines smart tracking, calming tools, and daily motivation
+            to keep your wellness journey organized and inspiring.
+          </p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#features">Explore Features</a>
+            <a class="btn ghost" href="water.html">Start Tracking</a>
+          </div>
+        </div>
+        <div class="dashboard-card" style="width: 100%; max-width: 600px; background: rgba(255, 255, 255, 0.08); border-radius: 24px; padding: 24px; box-shadow: var(--shadow);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
+            <h3 style="margin: 0;">Your Progress</h3>
+            <select id="dashboard-feature-select" style="padding: 8px; border-radius: 8px; background: rgba(255,255,255,0.1); color: #fff; border: 1px solid rgba(255,255,255,0.2); outline: none;">
+              <option value="habit" style="color: #000;">Habit Tracker</option>
+              <option value="water" style="color: #000;">Water Tracker</option>
+              <option value="meditation" style="color: #000;">Meditation Timer</option>
+              <option value="workout" style="color: #000;">Workout Split</option>
+              <option value="mood" style="color: #000;">Mood Tracker</option>
+            </select>
+          </div>
+          
+          <div style="display: flex; justify-content: space-between; margin-bottom: 16px;">
+            <div class="metric" style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 12px; flex: 1; margin-right: 12px;">
+              <span>Current Streak</span>
+              <strong id="dashboard-streak">0 Days</strong>
+            </div>
+            <div class="metric" style="background: rgba(255,255,255,0.05); padding: 12px; border-radius: 12px; flex: 1;">
+              <span>Graph Score</span>
+              <strong id="dashboard-score">0</strong>
+            </div>
+          </div>
+
+          <div id="dashboard-empty-msg" style="text-align: center; color: rgba(255,255,255,0.6); padding: 40px 20px;">
+            The user does not used it till now.
+          </div>
+          
+          <div id="dashboard-chart-container" style="position: relative; height: 200px; display: none;">
+            <canvas id="dashboard-chart"></canvas>
+          </div>
+        </div>
+      </section>
+
+      <section id="features" class="features">
+        <div class="section-header">
+          <h2>Explore Features</h2>
+          <p>Tap any card to open a dedicated tracker with smart insights.</p>
+        </div>
+        <div class="card-grid">
+          <article class="feature-card" data-link="water.html">
+            <div class="icon">💧</div>
+            <h3>Water Tracker</h3>
+            <p>Set goals, log intake, and visualize hydration progress.</p>
+            <button class="btn primary">Open</button>
+          </article>
+          <article class="feature-card" data-link="habit.html">
+            <div class="icon">📅</div>
+            <h3>Habit Tracker</h3>
+            <p>Build a 21-day streak with daily check-ins and progress.</p>
+            <button class="btn primary">Open</button>
+          </article>
+          <article class="feature-card" data-link="meditation.html">
+            <div class="icon">🧘</div>
+            <h3>Meditation Timer</h3>
+            <p>Find calm with a guided countdown and soothing visuals.</p>
+            <button class="btn primary">Open</button>
+          </article>
+          <article class="feature-card" data-link="period.html">
+            <div class="icon">🌸</div>
+            <h3>Period Tracker</h3>
+            <p>Predict upcoming cycles and ovulation windows with ease.</p>
+            <button class="btn primary">Open</button>
+          </article>
+          <article class="feature-card" data-link="workout.html">
+            <div class="icon">🏋️</div>
+            <h3>Workout Split Tracker</h3>
+            <p>Generate a personalized workout plan based on your fitness goal.</p>
+            <button class="btn primary">Open</button>
+          </article>
+          <article class="feature-card" data-link="mood.html">
+            <div class="icon">😌</div>
+            <h3>Mood Tracker</h3>
+            <p>Log your daily mood to discover patterns and improve your mental well-being.</p>
+            <button class="btn primary">Open</button>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="info-section">
+        <div class="section-header">
+          <h2>About FITCORE</h2>
+          <p>Purpose-built tools to elevate your daily fitness routine.</p>
+        </div>
+        <div class="info-grid">
+          <div class="info-card">
+            <h3>Purpose</h3>
+            <p>
+              FITCORE brings hydration, habits, mindfulness, wellness tracking,
+              and training plans into one seamless experience.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Mission</h3>
+            <p>
+              Help you stay consistent, motivated, and healthy through simple,
+              beautiful, and actionable insights.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Vision</h3>
+            <p>
+              A future where fitness progress feels effortless, guided, and
+              empowering for everyone.
+            </p>
+          </div>
+          <div class="info-card">
+            <h3>Why Fitness Matters</h3>
+            <p>
+              Movement builds strength, clarity, and confidence. FITCORE keeps
+              your wellness goals focused and attainable.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="form-section">
+        <div class="section-header">
+          <h2>Contact Us</h2>
+          <p>Questions or suggestions? We would love to hear from you.</p>
+        </div>
+        <div class="contact-card">
+          <div class="contact-item">
+            <span class="contact-icon">📱</span>
+            <div>
+              <h4>Phone</h4>
+              <p>+91 989XXXXXXX</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📧</span>
+            <div>
+              <h4>Email</h4>
+              <p>fitcore@gmail.com</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📍</span>
+            <div>
+              <h4>Location</h4>
+              <p>New Delhi, India</p>
+            </div>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">📸</span>
+            <div>
+              <h4>Instagram</h4>
+              <p>FITCORE_01</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="feedback" class="form-section">
+        <div class="section-header">
+          <h2>Feedback Form</h2>
+          <p>Help us improve by sharing your experience.</p>
+        </div>
+        <form class="form-card" id="feedback-form">
+          <div class="form-grid">
+            <div class="input-group">
+              <label for="feedback-name">Name</label>
+              <input id="feedback-name" type="text" placeholder="Your name" />
+            </div>
+            <div class="input-group">
+              <label for="feedback-email">Email</label>
+              <input
+                id="feedback-email"
+                type="email"
+                placeholder="you@example.com"
+              />
+            </div>
+          </div>
+          <div class="input-group">
+            <label for="feedback-rating">Rating (1-5 stars)</label>
+            <select id="feedback-rating">
+              <option value="5">★★★★★</option>
+              <option value="4">★★★★☆</option>
+              <option value="3">★★★☆☆</option>
+              <option value="2">★★☆☆☆</option>
+              <option value="1">★☆☆☆☆</option>
+            </select>
+          </div>
+          <div class="input-group">
+            <label for="feedback-message">Suggestions</label>
+            <textarea
+              id="feedback-message"
+              rows="4"
+              placeholder="Tell us what you would like to see next."
+            ></textarea>
+          </div>
+          <button class="btn primary" type="submit">Submit Feedback</button>
+          <p class="note" id="feedback-thanks" style="display: none;">
+            Thanks for your feedback! We appreciate your input.
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>FITCORE © 2026. Crafted for a stronger, healthier you.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>

@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Mood Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Mood Tracker</h1>
+      <p>
+        Log your mood throughout the day to track patterns and improve your well-being.
+      </p>
+    </section>
+
+    <section class="panel">
+      <div class="input-group" style="margin-bottom: 24px; max-width: 200px;">
+        <label for="mood-date">Select Date</label>
+        <input type="date" id="mood-date" class="form-input" />
+      </div>
+      <div class="panel-grid">
+        <div class="input-group">
+          <label>Morning Mood</label>
+          <div class="mood-selection" id="morning-moods">
+            <button class="mood-btn" data-val="1" data-tooltip="Awful">😫</button>
+            <button class="mood-btn" data-val="2" data-tooltip="Bad">☹️</button>
+            <button class="mood-btn" data-val="3" data-tooltip="Okay">😐</button>
+            <button class="mood-btn" data-val="4" data-tooltip="Good">🙂</button>
+            <button class="mood-btn" data-val="5" data-tooltip="Great">😄</button>
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Day Mood</label>
+          <div class="mood-selection" id="day-moods">
+            <button class="mood-btn" data-val="1" data-tooltip="Awful">😫</button>
+            <button class="mood-btn" data-val="2" data-tooltip="Bad">☹️</button>
+            <button class="mood-btn" data-val="3" data-tooltip="Okay">😐</button>
+            <button class="mood-btn" data-val="4" data-tooltip="Good">🙂</button>
+            <button class="mood-btn" data-val="5" data-tooltip="Great">😄</button>
+          </div>
+        </div>
+        <div class="input-group">
+          <label>Night Mood</label>
+          <div class="mood-selection" id="night-moods">
+            <button class="mood-btn" data-val="1" data-tooltip="Awful">😫</button>
+            <button class="mood-btn" data-val="2" data-tooltip="Bad">☹️</button>
+            <button class="mood-btn" data-val="3" data-tooltip="Okay">😐</button>
+            <button class="mood-btn" data-val="4" data-tooltip="Good">🙂</button>
+            <button class="mood-btn" data-val="5" data-tooltip="Great">😄</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats" style="margin-top: 24px;">
+        <div class="stat-card">
+          <p>Today's Overall Mood</p>
+          <strong id="today-mood">--</strong>
+        </div>
+        <div class="stat-card">
+          <p>7-Day Weekly Average</p>
+          <strong id="weekly-mood">--</strong>
+        </div>
+      </div>
+
+      <div class="action-row" style="margin-top: 24px;">
+        <button class="btn primary" id="save-mood">Save Today's Mood</button>
+        <a class="btn ghost" href="index.html">Back Home</a>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/mood.js"></script>
+  </body>
+</html>

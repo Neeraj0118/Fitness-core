@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FITCORE - Habit Tracker</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/base.css" />
+    <link rel="stylesheet" href="css/trackers.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav">
+        <a class="logo" href="index.html">FITCORE</a>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="index.html#features">Features</a>
+          <a href="index.html#about">About Us</a>
+          <a href="index.html#contact">Contact Us</a>
+          <a href="index.html#feedback">Feedback Form</a>
+        </div>
+        <button class="nav-toggle" aria-label="Open navigation">☰</button>
+      </nav>
+    </header>
+
+    <section class="page-hero">
+      <h1>Habit Tracker</h1>
+      <p>Commit to a 21-day challenge and build a powerful routine.</p>
+    </section>
+
+    <section class="panel">
+      <div class="panel-grid" style="margin-bottom: 24px;">
+        <div class="input-group">
+          <label for="habit-name">Enter New Habit</label>
+          <input id="habit-name" type="text" placeholder="e.g. Morning Run" />
+          <button class="btn primary" id="start-habit">
+            Start 21-Day Challenge
+          </button>
+        </div>
+      </div>
+
+      <div id="habits-container" style="display: flex; flex-direction: column; gap: 40px;">
+        <!-- Dynamic Habits Injected Here -->
+      </div>
+
+      <div class="action-row" style="margin-top: 32px;">
+        <a class="btn ghost" href="index.html">Back Home</a>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+    <script src="js/habit.js"></script>
+  </body>
+</html>
